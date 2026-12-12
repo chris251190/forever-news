@@ -13,6 +13,168 @@
 
 ForeverNewsSummaries = {
 
+  -- Announcement, December 12, 2026
+  [2447823] = {
+    date = "2026-12-12",
+    asOf = "2026-12-12",
+
+    en = {
+      overall = {
+        "Planned: raid loot is being adjusted to better fit players who already have a lot of pre-raid gear.",
+        "Planned: for bosses in the first half of each raid, mainly the usefulness of drops improves; for bosses in the second half, item levels also get a modest increase.",
+        "Planned: the change goes live with the hotfix on Monday, December 14, and affects most raid drops.",
+        "Tip: hold onto your raid drops, they may become more useful after this update.",
+      },
+    },
+
+    de = {
+      overall = {
+        "Geplant: Raid-Beute wird angepasst, damit sie besser zu Spielern mit viel Vorab-Ausrüstung passt.",
+        "Geplant: Bei Bossen in der ersten Hälfte jedes Raids verbessert sich vor allem die Nützlichkeit der Beute; bei Bossen in der zweiten Hälfte steigt zusätzlich leicht die Gegenstandsstufe.",
+        "Geplant: Die Änderung kommt mit dem Hotfix am Montag, 14. Dezember, und betrifft die meisten Raid-Beutestücke.",
+        "Tipp: Raid-Beute aufheben – sie könnte nach dem Update nützlicher sein.",
+      },
+    },
+  },
+
+  -- Hotfixes, December 11, 2026
+  [243152811211] = {
+    date = "2026-12-11",
+    asOf = "2026-12-12",
+
+    en = {
+      overall = {
+        "Dev note: several low-rank absorb spells and Drain Life were buffed to better match current player health, without increasing power at level 60.",
+        "Hyjal Summit / Anara Chillwind: Singularity and Starfall damage reduced by 35% and now resistable, plus several cooldown and target changes (exact numbers in-game).",
+        "Removed two enemies that spawned directly outside the Barrow Deeps instance portal in Winterspring.",
+        "Alchemy: many raid Elixirs, Flasks, and Potions now need fewer herbs, and 30-minute stat Elixirs now last 1 hour.",
+        "Enchanting: disenchanting crafted raid items no longer grants a Malleable Essence of Nature.",
+        "Damaged Undermine Supply Crate: better yields and a higher chance at rare materials; no longer drops Raw Winter Squid, Stonescale Eel, Devilsaur Leather, or Huge Emerald.",
+      },
+      classes = {
+        MAGE = {
+          "Ice Barrier absorb increased: Ranks 1-2 by 20%, Rank 3 by 10% (Rank 4 unchanged).",
+          "Mana Shield absorb increased: Ranks 1-4 by 20%, Rank 5 by 8% (Rank 6 unchanged).",
+          "Fire Ward and Frost Ward absorb increased: Ranks 1-3 by 30%, Rank 4 by 15% (Rank 5 unchanged).",
+        },
+        PRIEST = {
+          "Power Word: Shield absorb increased: Ranks 1-6 by 30%, Rank 7 by 20%, Rank 8 by 15%, Rank 9 by 7% (Rank 10 unchanged).",
+        },
+        WARLOCK = {
+          "Drain Life effect increased: Ranks 1-4 by 20%, Rank 5 by 9% (Rank 6 unchanged).",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Dev-Notiz: Mehrere schwache Absorb-Zauber und Drain Life wurden verstärkt, um die aktuelle Spieler-Health besser abzubilden – ohne die Stärke auf Stufe 60 zu erhöhen.",
+        "Hyjal Summit / Anara Chillwind: Schaden von Singularity und Starfall um 35 % gesenkt und jetzt widerstehbar, plus mehrere Änderungen an Cooldowns und Zielanzahl (genaue Werte im Spiel).",
+        "Zwei Gegner entfernt, die direkt vor dem Barrow-Deeps-Instanzportal in Winterspring gespawnt sind.",
+        "Alchemy: Viele Raid-Elixiere, Flasks und Tränke brauchen jetzt weniger Kräuter, und 30-Minuten-Stat-Elixiere halten jetzt 1 Stunde.",
+        "Enchanting: Das Entzaubern gecrafteter Raid-Items gibt keine Malleable Essence of Nature mehr.",
+        "Damaged Undermine Supply Crate: Bessere Ausbeute und höhere Chance auf seltene Materialien; liefert kein Raw Winter Squid, Stonescale Eel, Devilsaur Leather oder Huge Emerald mehr.",
+      },
+      classes = {
+        MAGE = {
+          "Ice Barrier-Absorption erhöht: Rang 1-2 um 20 %, Rang 3 um 10 % (Rang 4 unverändert).",
+          "Mana Shield-Absorption erhöht: Rang 1-4 um 20 %, Rang 5 um 8 % (Rang 6 unverändert).",
+          "Fire Ward- und Frost Ward-Absorption erhöht: Rang 1-3 um 30 %, Rang 4 um 15 % (Rang 5 unverändert).",
+        },
+        PRIEST = {
+          "Power Word: Shield-Absorption erhöht: Rang 1-6 um 30 %, Rang 7 um 20 %, Rang 8 um 15 %, Rang 9 um 7 % (Rang 10 unverändert).",
+        },
+        WARLOCK = {
+          "Drain Life-Effekt erhöht: Rang 1-4 um 20 %, Rang 5 um 9 % (Rang 6 unverändert).",
+        },
+      },
+    },
+  },
+
+  -- Announcement, December 11, 2026
+  [2447585] = {
+    date = "2026-12-11",
+    asOf = "2026-12-12",
+
+    en = {
+      overall = {
+        "Goal: lower crafting costs for raid consumables, fewer mid-raid Elixir refreshes, and more raid materials from dungeons.",
+        "Alchemy: 30-minute stat Elixirs now last 1 hour (short potions unchanged); many raid Flasks, Elixirs, and Potions need fewer herbs now.",
+        "Damaged Undermine Supply Crate: better yields and a higher chance at rare materials; no longer drops Raw Winter Squid, Stonescale Eel, Devilsaur Leather, or Huge Emerald.",
+        "The team says it will keep watching consumable pricing and profession health.",
+      },
+    },
+
+    de = {
+      overall = {
+        "Ziel: geringere Craft-Kosten für Raid-Verbrauchsgüter, seltener nötiges Elixier-Nachlegen im Raid und mehr Raid-Material aus Dungeons.",
+        "Alchemy: 30-Minuten-Stat-Elixiere halten jetzt 1 Stunde (kurze Tränke unverändert); viele Raid-Flasks, -Elixiere und -Tränke brauchen jetzt weniger Kräuter.",
+        "Damaged Undermine Supply Crate: Bessere Ausbeute und höhere Chance auf seltene Materialien; liefert kein Raw Winter Squid, Stonescale Eel, Devilsaur Leather oder Huge Emerald mehr.",
+        "Das Team will Preise bei Verbrauchsgütern und die Profession-Balance weiter im Auge behalten.",
+      },
+    },
+  },
+
+  -- Announcement, December 10, 2026
+  [2446356] = {
+    date = "2026-12-10",
+    asOf = "2026-12-11",
+
+    en = {
+      overall = {
+        "This forum post explains the Barrow Deeps and Hyjal Summit difficulty changes that already went live in today's hotfix (see that entry for the exact numbers).",
+        "Known issue: the quest \"The Wild King Must Die\" (Hyjal Summit) currently gives no rewards. A fix is planned for next week; players who finish it before then will get the rewards in a later hotfix.",
+      },
+    },
+
+    de = {
+      overall = {
+        "Dieser Forenbeitrag erklärt die Schwierigkeits-Änderungen für Barrow Deeps und Hyjal Summit, die mit dem heutigen Hotfix bereits live sind (die genauen Zahlen stehen im Hotfix-Eintrag).",
+        "Bekannter Fehler: Die Quest \"The Wild King Must Die\" (Hyjal Summit) gibt derzeit keine Belohnung. Eine Lösung ist für nächste Woche geplant; wer die Quest vorher abschließt, bekommt die Belohnung mit einem späteren Hotfix nachträglich.",
+      },
+    },
+  },
+
+  -- Hotfixes, December 10, 2026
+  [243152811210] = {
+    date = "2026-12-10",
+    asOf = "2026-12-11",
+
+    en = {
+      overall = {
+        "Barrow Deeps and Hyjal Summit: all enemies' melee damage reduced by 25%, plus lower health and ability damage on several specific bosses (exact per-boss numbers in-game).",
+        "Blackrock Spire: Rend Blackhand, Pyroguard Emberseer, and Lord Valthalak are now classified as Elite; Chromatic Elite Guards now respawn together with General Drakkisath.",
+        "Ruins of Lordaeron: Ghoul Plague's effect reduced.",
+        "Draconic Infused Emblem is now correctly unique-equipped.",
+        "Warsong Gulch: honor gained from capturing the flag increased to 180 (was 80).",
+        "Searing Gorge: the quest \"Suntara Stones\" now abandons correctly if the Singed Letter is deleted, and vice versa.",
+      },
+      classes = {
+        HUNTER = {
+          "Explosive Trap now hits consistently and correctly activates Entrapment; multiple Hunters can have it active on the same target at once.",
+          "Frost Trap: multiple Hunters can now have it active on the same target at once.",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Barrow Deeps und Hyjal Summit: Nahkampfschaden aller Gegner um 25 % gesenkt, zusätzlich weniger Leben und Fähigkeitsschaden bei mehreren einzelnen Bossen (genaue Werte pro Boss im Spiel).",
+        "Blackrock Spire: Rend Blackhand, Pyroguard Emberseer und Lord Valthalak sind jetzt als Elite eingestuft; Chromatic Elite Guards erscheinen jetzt zusammen mit General Drakkisath neu.",
+        "Ruins of Lordaeron: Effekt von Ghoul Plague verringert.",
+        "Draconic Infused Emblem ist jetzt korrekt unique-equipped.",
+        "Warsong Gulch: Ehre für das Erobern der Flagge auf 180 erhöht (war 80).",
+        "Searing Gorge: Die Quest \"Suntara Stones\" wird jetzt korrekt abgebrochen, wenn der Singed Letter gelöscht wird, und umgekehrt.",
+      },
+      classes = {
+        HUNTER = {
+          "Explosive Trap trifft jetzt zuverlässig und aktiviert Entrapment korrekt; mehrere Hunter können die Falle gleichzeitig auf demselben Ziel aktiv haben.",
+          "Frost Trap: Mehrere Hunter können die Falle jetzt gleichzeitig auf demselben Ziel aktiv haben.",
+        },
+      },
+    },
+  },
+
   -- Announcement, November 8, 2026
   [2406595] = {
     date = "2026-11-08",
@@ -761,6 +923,32 @@ ForeverNewsSummaries = {
           "Gleicher Apprentice-Riding-Fix wie bei Paladinen, für das Stufe-40-Klassen-Mount.",
           "Grund-Leben und Lebensskalierung der Pets um 25 % erhöht; Auto-Attack-Schaden der Pets um 20 % gesenkt; Health-Funnel-Heilung +25 %.",
         },
+      },
+    },
+  },
+
+  -- Hotfixes, December 9, 2026
+  [243152811209] = {
+    date = "2026-12-09",
+    asOf = "2026-12-10",
+
+    en = {
+      overall = {
+        "World buffs Warchief's Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer now work in all 6 capital cities (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, Darnassus).",
+        "Warchief's Blessing and Might of Stormwind no longer work in Durotar, The Barrens, Elwynn Forest, Westfall, or Redridge Mountains.",
+        "Enchanting: Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now correctly grant +5 Defense (was incorrectly +2).",
+        "Darkmoon Faire Decks are working again.",
+        "Dungeons: Stratholme - Premium Grimm Tobacco now reliably spawns Ezra Grimm; Grand Crusader Dathrohan now always transforms at 40% health.",
+      },
+    },
+
+    de = {
+      overall = {
+        "Die Weltbuffs Warchief's Blessing, Might of Stormwind und Rallying Cry of the Dragonslayer wirken jetzt in allen 6 Hauptstädten (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, Darnassus).",
+        "Warchief's Blessing und Might of Stormwind wirken nicht mehr in Durotar, The Barrens, Elwynn Forest, Westfall oder Redridge Mountains.",
+        "Verzauberungskunst: Enchant Bracer - Lesser Deflection und Enchant Necklace - Deflection geben jetzt korrekt +5 Verteidigung (war fälschlich +2).",
+        "Darkmoon Faire Decks funktionieren wieder.",
+        "Dungeons: Stratholme - Premium Grimm Tobacco lässt jetzt zuverlässig Ezra Grimm erscheinen; Grand Crusader Dathrohan verwandelt sich jetzt immer bei 40 % Leben.",
       },
     },
   },
