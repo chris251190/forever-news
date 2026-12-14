@@ -182,6 +182,20 @@ function Get-LineCount($sections) {
     $n = 0; foreach ($s in $sections) { $n += $s.lines.Count }; return $n
 }
 
+# Reads the News.lua written by a previous run, so an entry whose source has gone away for
+# good (e.g. the beta forum thread after launch) is not lost on every future run - it is kept
+# verbatim (Raw) unless a freshly fetched entry with the same id replaces it.
+function Get-ExistingEntries([string]$path) {
+    $result = New-Object System.Collections.ArrayList
+    if (-not (Test-Path $path)) { return $result }
+    $text = [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
+    $blocks = [regex]::Matches($text, '(?ms)^    \{\r?\n      id = (\d+), date = "([^"]*)".*?\r?\n    \},\r?\n')
+    foreach ($b in $blocks) {
+        [void]$result.Add([pscustomobject]@{ Id = [long]$b.Groups[1].Value; Date = $b.Groups[2].Value; Raw = $b.Value })
+    }
+    return $result
+}
+
 # returns the substring of the first balanced <ul> ... </ul>
 function Get-FirstList([string]$html) {
     $start = $html.IndexOf('<ul')
@@ -310,6 +324,18 @@ try {
     }
 } catch { Write-Warning "Forum-Ankuendigungen nicht lesbar: $_" }
 
+# ---------------------------------------------------------------- merge with the previous News.lua
+# Keep entries a fresh fetch no longer finds (dead source), unless this run replaces them by id.
+$existing   = Get-ExistingEntries $OutFile
+$fetchedIds = @{}; foreach ($e in $entries) { $fetchedIds[[long]$e.Id] = $true }
+$kept = 0
+foreach ($old in $existing) {
+    if ($fetchedIds.ContainsKey($old.Id)) { continue }
+    [void]$entries.Add([pscustomobject]@{ Id = $old.Id; Date = $old.Date; Raw = $old.Raw })
+    $kept++
+}
+if ($kept -gt 0) { Write-Host "Aus altem Stand uebernommen (Quelle nicht mehr erreichbar): $kept Eintraege" }
+
 # ---------------------------------------------------------------- write News.lua (newest first)
 $sorted = $entries | Sort-Object @{ e = 'Date'; Descending = $true }, @{ e = 'Id'; Descending = $true }
 
@@ -319,6 +345,10 @@ $sb = New-Object System.Text.StringBuilder
 [void]$sb.AppendLine("  generated = `"$(Get-Date -Format 'yyyy-MM-dd HH:mm')`",")
 [void]$sb.AppendLine("  items = {")
 foreach ($e in $sorted) {
+    if ($e.PSObject.Properties['Raw'] -and $e.Raw) {
+        [void]$sb.Append($e.Raw)
+        continue
+    }
     [void]$sb.AppendLine("    {")
     [void]$sb.AppendLine("      id = $($e.Id), date = $(ConvertTo-LuaString $e.Date), category = $(ConvertTo-LuaString $e.Cat),")
     [void]$sb.AppendLine("      title = $(ConvertTo-LuaString $e.Title),")
