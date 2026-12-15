@@ -13,6 +13,42 @@
 
 ForeverNewsSummaries = {
 
+  -- Hotfixes, December 14, 2026
+  [243152811214] = {
+    date = "2026-12-14",
+    asOf = "2026-12-15",
+
+    en = {
+      overall = {
+        "Barrow Deeps / Well of Sorrow: fixed a bug that prevented casting spells while both Power Overwhelming and Clearcasting were active.",
+        "Hyjal Summit: melee power of the Underdusk Frenzies significantly reduced.",
+        "Most gear rewards from Barrow Deeps, Hyjal Summit, and Onyxia's Lair raid bosses have been modestly improved.",
+        "Fixed an issue that allowed Power Overwhelming to be taken outside of raid instances.",
+      },
+      classes = {
+        MAGE = {
+          "Winter's Chill's chance to apply from Frostbolt now depends on Frostbolt's cast time vs. its maximum cast time.",
+          "Example: a 1-second cast Frostbolt has a 40% chance with Improved Frostbolt talented; a 1.5-second cast Frostbolt has a 50% chance without that talent.",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Barrow Deeps / Well of Sorrow: Bug behoben, der das Wirken von Zaubern verhinderte, wenn Power Overwhelming und Clearcasting gleichzeitig aktiv waren.",
+        "Hyjal Summit: Nahkampfschaden der Underdusk Frenzies deutlich gesenkt.",
+        "Die meisten Beutegegenstände von Boss-Encountern in Barrow Deeps, Hyjal Summit und Onyxia's Lair wurden leicht verbessert.",
+        "Fehler behoben, durch den Power Overwhelming außerhalb von Raid-Instanzen mitgenommen werden konnte.",
+      },
+      classes = {
+        MAGE = {
+          "Die Chance von Frostbolt, Winter's Chill auszulösen, hängt jetzt von der Frostbolt-Zauberzeit im Vergleich zur maximalen Zauberzeit ab.",
+          "Beispiel: Ein 1-Sekunden-Frostbolt hat mit Improved Frostbolt 40 % Chance; ein 1,5-Sekunden-Frostbolt ohne dieses Talent 50 % Chance.",
+        },
+      },
+    },
+  },
+
   -- Announcement, December 12, 2026
   [2447823] = {
     date = "2026-12-12",
