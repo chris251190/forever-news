@@ -13,6 +13,298 @@
 
 ForeverNewsSummaries = {
 
+  -- Announcement, December 21, 2026
+  [2457893] = {
+    date = "2026-12-21",
+    asOf = "2026-12-22",
+
+    en = {
+      overall = {
+        "Planned: with the weekly maintenance on Dec 22, several Mage abilities get more base damage.",
+        "More class changes are expected in January.",
+      },
+      classes = {
+        MAGE = {
+          "Fire: Pyroblast (non-periodic) +11%, Fire Blast +9%, Fireball (non-periodic) +13%, Scorch +12%.",
+          "Arcane: Arcane Missiles +13%, Arcane Blast +14%, Arcane Wrath +19%.",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Geplant: Mit der wöchentlichen Wartung am 22. Dezember bekommen mehrere Mage-Fähigkeiten mehr Grundschaden.",
+        "Weitere Klassenänderungen werden für Januar erwartet.",
+      },
+      classes = {
+        MAGE = {
+          "Fire: Pyroblast (nicht periodisch) +11 %, Fire Blast +9 %, Fireball (nicht periodisch) +13 %, Scorch +12 %.",
+          "Arcane: Arcane Missiles +13 %, Arcane Blast +14 %, Arcane Wrath +19 %.",
+        },
+      },
+    },
+  },
+
+  -- Hotfixes, December 18, 2026
+  [243152811218] = {
+    date = "2026-12-18",
+    asOf = "2026-12-22",
+
+    en = {
+      overall = {
+        "Camping buffs are no longer lost when you get a similar buff; they pause at 0 value and resume afterwards.",
+        "Paladins and Warlocks missing apprentice riding after their level 40 class quest can now get the training for free from several NPCs.",
+        "Barrow Deeps: no longer stuck in combat in the Seat of the Raven; Cache of the Wardens can be looted by all participants.",
+        "Maraudon: Shadowshard Fragments now drop for all group members.",
+        "Blackmaw Hold: the quest item for \"The Reliquary of Tyr\" can be looted by several party members.",
+        "Gadgetzan: player spells should no longer behave erratically.",
+        "Fixed a bug where some creature-specific Attack Power set bonuses did not affect Ranged Attack Power.",
+      },
+      classes = {
+        WARRIOR = {
+          "Fixed a bug where Iron Will did not reduce the duration of fears and stuns.",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Camping-Buffs gehen nicht mehr verloren, wenn du einen ähnlichen Buff bekommst; sie pausieren bei Wert 0 und wirken danach weiter.",
+        "Paladine und Hexenmeister ohne Apprentice Riding nach der Klassenquest auf Stufe 40 können das Training jetzt bei mehreren NPCs kostenlos bekommen.",
+        "Barrow Deeps: kein Festhängen im Kampf mehr im Seat of the Raven; Cache of the Wardens kann von allen Teilnehmern geplündert werden.",
+        "Maraudon: Shadowshard Fragments droppen jetzt für alle Gruppenmitglieder.",
+        "Blackmaw Hold: Das Quest-Item für \"The Reliquary of Tyr\" kann von mehreren Gruppenmitgliedern geplündert werden.",
+        "Gadgetzan: Zauber von Spielern sollten sich nicht mehr unberechenbar verhalten.",
+        "Fehler behoben: Manche kreaturenspezifischen Attack-Power-Set-Boni wirkten nicht auf Ranged Attack Power.",
+      },
+      classes = {
+        WARRIOR = {
+          "Fehler behoben: Iron Will verkürzte die Dauer von Fears und Stuns nicht.",
+        },
+      },
+    },
+  },
+
+  -- Hotfixes, December 17, 2026
+  [243152811217] = {
+    date = "2026-12-17",
+    asOf = "2026-12-22",
+
+    en = {
+      overall = {
+        "Herbs: average herbs per node +100% (not for scarce or zone/quest-specific resources).",
+        "High-level herbs have a 1-3% chance to also contain 1 bonus Black Lotus.",
+        "Enemies that drop food and potions now drop mana potions twice as often and food somewhat less often.",
+        "Eight Cooking recipes (e.g. Soaring Pamplona, Bat Hachee) now sell for 5 silver and are no longer Bind-on-Pickup; Formula: Enchant Bracer - Agility is no longer Bind-on-Pickup.",
+        "Hyjal Summit: Council of Thorns and Anara Chillwind now reset when you leave their area.",
+        "Hyjal Summit: yesterday's change to Crushing Brambles damage was reverted. The Wild King's health was reduced by 40%, not 60% (typo).",
+        "Barrow Deeps: if you die inside, a Fallen Warden near the Winterspring entrance can teleport your spirit to the Mount Hyjal entrance.",
+        "Venomhide Ravasaur no longer requires Raptor Riding and now has a 3 second cast time.",
+        "Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth).",
+        "Camping: Leader of the Pack and Moonkin Aura no longer stack with the Camp Chair buff.",
+      },
+      classes = {
+        MAGE = {
+          "Arcane Wrath now benefits from the Gnome racial Eureka! and the Arcane Subtlety talent.",
+          "Counterspell now benefits from the Arcane Subtlety talent.",
+        },
+        WARLOCK = {
+          "Fixed a bug where the channel of Rain of Fire benefited from Haste.",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Kräuter: durchschnittliche Menge pro Fundstelle +100 % (nicht bei seltenen oder zonen-/questspezifischen Ressourcen).",
+        "Hochstufige Kräuter enthalten mit 1-3 % Chance zusätzlich 1 Black Lotus.",
+        "Gegner, die Essen und Tränke droppen, lassen jetzt doppelt so oft Manatränke und etwas seltener Essen fallen.",
+        "Acht Cooking-Rezepte (z. B. Soaring Pamplona, Bat Hachee) kosten jetzt 5 Silber und sind nicht mehr Bind-on-Pickup; Formula: Enchant Bracer - Agility ist nicht mehr Bind-on-Pickup.",
+        "Hyjal Summit: Council of Thorns und Anara Chillwind setzen sich jetzt zurück, wenn man ihr Gebiet verlässt.",
+        "Hyjal Summit: Die gestrige Änderung am Schaden von Crushing Brambles wurde zurückgenommen. Das Leben des Wild King wurde um 40 % gesenkt, nicht um 60 % (Tippfehler).",
+        "Barrow Deeps: Wer drinnen stirbt, kann bei einem Fallen Warden nahe dem Winterspring-Eingang den Geist zum Eingang am Mount Hyjal teleportieren lassen.",
+        "Venomhide Ravasaur braucht kein Raptor Riding mehr und hat jetzt 3 Sekunden Zauberzeit.",
+        "Red Winter Hat und Green Winter Hat sind jetzt Cosmetic (vorher Cloth).",
+        "Camping: Leader of the Pack und Moonkin Aura stapeln sich nicht mehr mit dem Camp-Chair-Buff.",
+      },
+      classes = {
+        MAGE = {
+          "Arcane Wrath profitiert jetzt vom Gnom-Volksbonus Eureka! und vom Talent Arcane Subtlety.",
+          "Counterspell profitiert jetzt vom Talent Arcane Subtlety.",
+        },
+        WARLOCK = {
+          "Fehler behoben: Der Kanal von Rain of Fire profitierte von Haste.",
+        },
+      },
+    },
+  },
+
+  -- Hotfixes, December 16, 2026
+  [243152811216] = {
+    date = "2026-12-16",
+    asOf = "2026-12-22",
+
+    en = {
+      overall = {
+        "Barrow Deeps & Hyjal Summit: non-encounter enemies lose 15% health and 10% melee damage.",
+        "Barrow Deeps & Hyjal Summit: health and damage of nearly every boss reduced (e.g. Ancient of Decay health -35%, Onyxia health -33%, Ravus and Darlissa health -40%).",
+        "Hyjal Summit, Time-Lost Battalion: Vaelorian, Basaltus and Astraea health -40%.",
+        "Barrow Deeps, Well of Sorrow: enrage timer +60 seconds.",
+        "Hyjal Summit, Council of Thorns: Empowering Roar now increases damage by 5% (was 10%).",
+        "Barrow Deeps: Crystal Revenants are now immune to crowd control; Hungering Felhounds can no longer be Subjugated or Feared.",
+        "Quest \"In Dreams\" (Western Plaguelands): Taelan and Tirion despawn sooner; it can also be turned in to Tirion in Eastern Plaguelands.",
+        "Snowballs no longer trigger other effects, except holiday cheer.",
+        "Hyjal Berries can now drop from Hyjal Bears and local Deadwood Furbolgs.",
+      },
+      classes = {
+        WARRIOR = {
+          "Fury: fixed the Enrage talent not giving the correct damage increase after being hit by a critical strike.",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Barrow Deeps & Hyjal Summit: Gegner außerhalb der Bosskämpfe verlieren 15 % Leben und 10 % Nahkampfschaden.",
+        "Barrow Deeps & Hyjal Summit: Leben und Schaden fast aller Bosse gesenkt (z. B. Ancient of Decay Leben -35 %, Onyxia Leben -33 %, Ravus und Darlissa Leben -40 %).",
+        "Hyjal Summit, Time-Lost Battalion: Leben von Vaelorian, Basaltus und Astraea -40 %.",
+        "Barrow Deeps, Well of Sorrow: Enrage-Timer +60 Sekunden.",
+        "Hyjal Summit, Council of Thorns: Empowering Roar erhöht den Schaden jetzt um 5 % (vorher 10 %).",
+        "Barrow Deeps: Crystal Revenants sind jetzt immun gegen Crowd Control; Hungering Felhounds können nicht mehr Subjugated oder gefeart werden.",
+        "Quest \"In Dreams\" (Western Plaguelands): Taelan und Tirion verschwinden früher; sie kann auch bei Tirion in den Eastern Plaguelands abgegeben werden.",
+        "Snowballs lösen keine anderen Effekte mehr aus, außer holiday cheer.",
+        "Hyjal Berries können jetzt auch von Hyjal Bears und Deadwood Furbolgs dort droppen.",
+      },
+      classes = {
+        WARRIOR = {
+          "Fury: Fehler behoben, durch den das Talent Enrage nach einem erlittenen kritischen Treffer nicht den richtigen Schadensbonus gab.",
+        },
+      },
+    },
+  },
+
+  -- Announcement, December 16, 2026
+  [2452302] = {
+    date = "2026-12-16",
+    asOf = "2026-12-16",
+
+    en = {
+      overall = {
+        "Planned: starting Dec 17, health and damage of almost every Hyjal Summit and Barrow Deeps encounter will be reduced again (no exact numbers given).",
+        "Umbrinoth is excluded from this change - he's meant to stay an optional hard fight.",
+        "Plans to discuss raid difficulty and consumable costs in the WoW: Forever Podcast in January.",
+      },
+    },
+
+    de = {
+      overall = {
+        "Geplant: Ab 17. Dezember werden Leben und Schaden von fast jedem Encounter in Hyjal Summit und Barrow Deeps erneut gesenkt (keine genauen Zahlen genannt).",
+        "Umbrinoth ist von dieser Änderung ausgenommen - er soll eine optionale, schwere Herausforderung bleiben.",
+        "Im WoW: Forever Podcast im Januar wollen sie mehr zu Raid-Schwierigkeit und Verbrauchsgüter-Kosten sagen.",
+      },
+    },
+  },
+
+  -- Announcement, December 16, 2026
+  [2452142] = {
+    date = "2026-12-16",
+    asOf = "2026-12-16",
+
+    en = {
+      overall = {
+        "The PTR for patch 1.60.2 is now open to test upcoming WoW: Forever content.",
+        "More details about what's in this patch are coming soon.",
+      },
+    },
+
+    de = {
+      overall = {
+        "Der PTR für Patch 1.60.2 ist jetzt offen, um kommende WoW: Forever-Inhalte zu testen.",
+        "Mehr Details zum Inhalt dieses Patches folgen bald.",
+      },
+    },
+  },
+
+  -- Hotfixes, December 15, 2026
+  [243152811215] = {
+    date = "2026-12-15",
+    asOf = "2026-12-16",
+
+    en = {
+      overall = {
+        "Dev note: Paladin, Priest and Shaman healing buffed, Warrior PvP fixes (as previewed on Dec 11).",
+        "Barrow Deeps & Hyjal Summit: health of most non-boss enemies reduced by 15%.",
+        "Hyjal Summit: fixed a bug where Jereman could sometimes despawn after an end-wing boss died.",
+        "Shaper's Terrace: Snowtalon, Cinder, Bolt, and Vitrix now drop Tarnished Undermine Reals.",
+        "Fixed a bug blocking the 4-piece set bonuses of Rock Sentinel Slicer, Matron's Call, and Spirit of Eskhandar's gear.",
+        "Hyjal Summit quest \"The Wild King Must Die\" now gives a reward; already finished it? Collect it from Rix Xizzix in Booty Bay.",
+      },
+      classes = {
+        PALADIN = {
+          "Holy Shock base healing before spell power +100%; Oath of Light's bonus to it +74% (max level: 600, was 345).",
+          "Flash of Light bonus from Oath of Light +100% (max level: 350, was 175); Oath of Light no longer costs Mana.",
+          "Infusion of Light: no more charges, now cuts Holy Light cast time by 1 sec for the full 15 sec.",
+          "Illumination refunds 70% of base mana cost (was 50%); Light's Vigil mana cost -20% (all ranks).",
+        },
+        PRIEST = {
+          "Soul Warding's mana discount to Power Word: Shield up to 60% (was 15%).",
+          "Penance base healing +100%.",
+          "Power Infusion now always also affects the Priest, not just the target.",
+          "Power Word: Shield now benefits from Power Infusion.",
+        },
+        SHAMAN = {
+          "Riptide cooldown down to 8 sec (was 12); spell power benefit per tick up to 20% (was 10%); now ticks once immediately on application.",
+          "Riptide's bonus to Chain Heal up to 50% (was 25%).",
+          "Purification also cuts Healing Wave and Chain Heal cast time (0.1-0.5 sec by rank); Tidal Focus mana cost reduction up to 2/4/6/8/10% (was 1/2/3/4/5%).",
+          "Mana Tide Totem (all ranks) grants 25% more Mana.",
+        },
+        WARRIOR = {
+          "Arms: Spearing Strike now generates 15 Rage (was costing 15); cooldown down to 15 sec (was 20); extra damage now also applies to targets with an active Physical absorb (e.g. Ice Barrier, PW:S).",
+          "Arms: Mortal Strike now deals 150% weapon damage (was 100%).",
+          "Fury: Enrage now triggers from any hit taken (30% chance, +2/4/6/8/10% Physical damage) or any crit taken (100% chance, +5/10/15/20/25%), 12 sec duration.",
+          "Protection: Iron Will is now a 3-point talent granting 5/10/15% Fear/Stun duration reduction (was a 5-point talent granting 3/6/9/12/15%).",
+        },
+      },
+    },
+
+    de = {
+      overall = {
+        "Dev-Notiz: Heilung von Paladin, Priester und Schamane gestärkt, PvP-Probleme beim Krieger behoben (wie am 11. Dezember angekündigt).",
+        "Barrow Deeps & Hyjal Summit: Leben der meisten Nicht-Boss-Gegner um 15 % gesenkt.",
+        "Hyjal Summit: Bug behoben, durch den Jereman nach dem Tod eines End-Flügel-Bosses manchmal verschwand.",
+        "Shaper's Terrace: Snowtalon, Cinder, Bolt und Vitrix droppen jetzt Tarnished Undermine Reals.",
+        "Fehler behoben, der die 4-Set-Boni von Rock Sentinel Slicer, Matron's Call und Spirit of Eskhandar's blockierte.",
+        "Hyjal-Summit-Quest \"The Wild King Must Die\" gibt jetzt eine Belohnung; schon erledigt? Bei Rix Xizzix in Booty Bay abholen.",
+      },
+      classes = {
+        PALADIN = {
+          "Holy Shock Grundheilung vor Spell Power um 100 % erhöht; Oath-of-Light-Bonus darauf um 74 % (Maximalstufe jetzt 600, vorher 345).",
+          "Flash-of-Light-Bonus durch Oath of Light um 100 % erhöht (Maximalstufe 350, vorher 175); Oath of Light kostet keine Mana mehr.",
+          "Infusion of Light: keine Ladungen mehr, verkürzt jetzt die Zauberzeit von Holy Light um 1 Sekunde für die vollen 15 Sekunden.",
+          "Illumination erstattet jetzt 70 % der Grund-Manakosten (vorher 50 %); Manakosten von Light's Vigil (alle Ränge) um 20 % gesenkt.",
+        },
+        PRIEST = {
+          "Soul Warding senkt die Manakosten von Power Word: Shield jetzt um 60 % (vorher 15 %).",
+          "Penance-Grundheilung um 100 % erhöht.",
+          "Power Infusion wirkt jetzt immer auch auf den Priester selbst, nicht nur auf das Ziel.",
+          "Power Word: Shield profitiert jetzt von Power Infusion.",
+        },
+        SHAMAN = {
+          "Riptide-Cooldown auf 8 Sek. gesenkt (vorher 12); Spell-Power-Bonus pro Tick auf 20 % erhöht (vorher 10 %); tickt jetzt beim Wirken sofort einmal.",
+          "Riptide-Bonus auf Chain Heal auf 50 % erhöht (vorher 25 %).",
+          "Purification verkürzt jetzt auch die Zauberzeit von Healing Wave und Chain Heal (0,1-0,5 Sek. je nach Rang); Tidal Focus senkt Manakosten von Heilzaubern jetzt um 2/4/6/8/10 % (vorher 1/2/3/4/5 %).",
+          "Mana Tide Totem (alle Ränge) gewährt jetzt 25 % mehr Mana.",
+        },
+        WARRIOR = {
+          "Arms: Spearing Strike erzeugt jetzt 15 Rage (statt 15 Rage zu kosten); Cooldown auf 15 Sek. gesenkt (vorher 20); erhöhter Schaden wirkt jetzt auch gegen Ziele mit aktivem Physical-Schadens-Absorb (z. B. Ice Barrier, PW:S).",
+          "Arms: Mortal Strike macht jetzt 150 % Waffenschaden (vorher 100 %).",
+          "Fury: Enrage löst jetzt bei jedem erlittenen Treffer aus (30 % Chance, +2/4/6/8/10 % Physical-Schaden) oder bei jedem erlittenen kritischen Treffer (100 % Chance, +5/10/15/20/25 %), hält 12 Sek.",
+          "Protection: Iron Will ist jetzt ein 3-Punkte-Talent mit 5/10/15 % Fear-/Stun-Dauer-Reduktion (vorher ein 5-Punkte-Talent mit 3/6/9/12/15 %).",
+        },
+      },
+    },
+  },
+
   -- Hotfixes, December 14, 2026
   [243152811214] = {
     date = "2026-12-14",
